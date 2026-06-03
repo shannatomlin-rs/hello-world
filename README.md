@@ -2,7 +2,7 @@
 
 A simple greeting script.
 
-## Usege
+## Usage
 
 Run the script:
 
@@ -10,7 +10,7 @@ Run the script:
 python greet.py
 ```
 
-## Fetures
+## Features
 
 - Greets the user by name
-- Says goodbye when your done
+- Says goodbye when you're done
